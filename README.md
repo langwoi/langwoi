@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0F172A,100:0369A1&height=200&section=header&text=Galang%20Cipta%20Ramadhan&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Full-Stack%20Web%20%7C%20Embedded%20%26%20CV&descSize=16&descAlignY=59&descColor=7DD3FC&animation=fadeIn" alt="Galang Cipta Ramadhan" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&height=36&lines=D4+Teknik+Komputer+%40+PENS+Surabaya;Web+Developer+%40+PensMate+%26+SRE+PENS;Embedded+Systems+%26+Robotics;OpenCV%2C+YOLOv8+%26+ROS+2" alt="Typing SVG" />
 
