@@ -86,18 +86,3 @@ const galang = {
 <img src="https://img.shields.io/badge/KiCad-161B22?style=for-the-badge&logo=kicad&logoColor=38BDF8" alt="KiCad" />
 
 </div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=galangcipss&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=818CF8" alt="GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=galangcipss&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=galangcipss&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=galangcipss&bg_color=0D1117&color=94A3B8&line=38BDF8&point=F8FAFC&area=true&area_color=0EA5E9&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity" />
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:0F172A,100:0369A1&height=100&section=footer" alt="" />
